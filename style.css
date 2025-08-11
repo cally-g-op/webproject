@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+background-color: rosybrown;
+    
+}
+.wrapper{
+    width: 450px;
+    background-color: rgb(47, 167, 214);
+    color: #17980b;
+    border: #ad09a7;
+}
+.wrapper h1{
+    font-size: 40px;
+    text-align: center;
+
+}
+.wrapper .input-box{
+    width: 90%;
+    height: 50%;
+    margin: 36px;
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border: 3px solid rgba(6, 143, 22, 0.2);
+    border-radius: 40px;
+}
+.input-box input::placeholder{
+    color: #b6cbb8;
+padding: 3px;
+
+}
+.wrapper .remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+padding-right: 10px;
+}
+.remember-forgot label input{
+    accent-color: #ad09a7;
+    margin-right: 3px;
+   
+
+}
+.remember-forgot a{
+    color: #fff;
+    text-decoration: none;
+}
+.remember-forgot a:hover{
+    text-decoration: underline;
+
+}
+.wrapper .btn{
+    width: 100%;
+    height: 45px;
+    background-color: #fff;
+    border: none;
+    outline-offset: none;
+    border-radius: 20px;
+    box-shadow: 0 0 3px rgba(187, 199, 28, 0.1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #d61c98;
+    font-weight: 600;
+
+}
+.wrapper .register-link{
+    font-size: 14.5px;
+    text-align: left;
+    margin-top: 20px;
+
+}
